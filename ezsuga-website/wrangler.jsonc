@@ -1,0 +1,11 @@
+// Cloudflare deployment config — serves the static export in ./out
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ezsuga-website",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

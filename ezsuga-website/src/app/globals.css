@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  /* EZSUGA brand palette */
+  --color-navy: #08243d;
+  --color-navy-800: #0b2e4e;
+  --color-navy-700: #0f3a60;
+  --color-blue: #123b5d;
+  --color-teal: #11c5bd;
+  --color-teal-600: #0ea39d;
+  --color-mist: #f4f7fa;
+  --color-ink: #172b3a;
+  --color-soft: #5c7083;
+  --color-line: #e3eaf0;
+
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-card: 0 18px 45px rgba(8, 36, 61, 0.09);
+  --shadow-card-hover: 0 26px 60px rgba(8, 36, 61, 0.16);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: var(--color-mist);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(17, 197, 189, 0.25);
+}

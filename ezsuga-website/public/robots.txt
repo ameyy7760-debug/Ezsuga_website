@@ -1,0 +1,6 @@
+# EZSUGA PRIVATE LIMITED
+# Replace the sitemap host once the corporate domain is confirmed.
+User-agent: *
+Allow: /
+
+Sitemap: https://ezsuga.example/sitemap.xml

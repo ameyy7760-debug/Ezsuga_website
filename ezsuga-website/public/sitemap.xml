@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://ezsuga.example with the confirmed corporate domain. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ezsuga.example/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://ezsuga.example/about/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ezsuga.example/companies/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ezsuga.example/capabilities/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ezsuga.example/leadership/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ezsuga.example/careers/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ezsuga.example/contact/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>

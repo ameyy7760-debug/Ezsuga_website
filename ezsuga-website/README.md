@@ -113,7 +113,7 @@ use the `https://ezsuga.example` placeholder.
 ### Configure contact details & the enquiry form
 
 Edit `siteConfig.contact` in [`src/data/site.ts`](src/data/site.ts) — the
-email, phone and registered-office address are placeholders. To activate
+registered-office address is a placeholder until confirmed. To activate
 the contact form, set a form-service endpoint (e.g. Formspree):
 
 ```bash

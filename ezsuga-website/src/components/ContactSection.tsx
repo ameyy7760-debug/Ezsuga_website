@@ -1,7 +1,8 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { Building2, Mail, MapPin, Phone } from "lucide-react";
+import { Building2, Mail, MapPin } from "lucide-react";
+import { BrandWordmark } from "@/components/Brand";
 import SectionHeading from "@/components/SectionHeading";
 import { siteConfig } from "@/data/site";
 
@@ -47,6 +48,9 @@ export default function ContactSection() {
         <div className="mt-14 grid gap-10 lg:grid-cols-[1fr_1.3fr]">
           {/* Contact information */}
           <div className="rounded-3xl bg-navy p-8 text-white sm:p-10">
+            <div className="mb-6">
+              <BrandWordmark className="h-8" />
+            </div>
             <h3 className="font-display text-xl font-extrabold">
               {siteConfig.legalName}
             </h3>
@@ -79,17 +83,6 @@ export default function ContactSection() {
                   >
                     {siteConfig.contact.email}
                   </a>
-                </div>
-              </li>
-              <li className="flex items-start gap-4">
-                <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-teal/15 text-teal">
-                  <Phone className="size-5" aria-hidden="true" />
-                </span>
-                <div>
-                  <p className="text-sm font-bold">Phone</p>
-                  <p className="mt-1 text-sm text-white/70">
-                    {siteConfig.contact.phone}
-                  </p>
                 </div>
               </li>
               <li className="flex items-start gap-4">

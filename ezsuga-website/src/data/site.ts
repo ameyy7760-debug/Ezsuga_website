@@ -19,10 +19,8 @@ export const siteConfig = {
     "EZSUGA PRIVATE LIMITED is a future-focused organization committed to empowering individuals, institutions, and enterprises through innovative solutions in Talent Acquisition, Education, Artificial Intelligence, Technology, Business Consulting, Digital Transformation, Research & Development, and Global Strategic Partnerships.",
 
   contact: {
-    /** Placeholder — replace with the confirmed corporate email. */
-    email: "info@ezsuga.example",
-    /** Placeholder — replace with the confirmed corporate phone number. */
-    phone: "+91 00000 00000",
+    /** Corporate email. */
+    email: "info@ezsuga.com",
     /** Registered-office State per the MOA. Full address to be announced. */
     address: "Registered Office: State of Tamil Nadu, India",
     addressNote:

@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { Mail, MapPin, Phone } from "lucide-react";
-import { BrandMark } from "@/components/Brand";
+import { Mail, MapPin } from "lucide-react";
+import { BrandWordmark } from "@/components/Brand";
 import { companies } from "@/data/companies";
 import { siteConfig } from "@/data/site";
 
@@ -20,7 +20,7 @@ export default function Footer() {
       <div className="mx-auto grid w-full max-w-7xl gap-12 px-5 py-16 sm:px-8 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr]">
         <div>
           <Link href="/" aria-label={`${siteConfig.legalName} — Home`}>
-            <BrandMark />
+            <BrandWordmark />
           </Link>
           <p className="mt-5 text-sm font-bold text-teal">{siteConfig.tagline}</p>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-white/60">
@@ -88,10 +88,6 @@ export default function Footer() {
               >
                 {siteConfig.contact.email}
               </a>
-            </li>
-            <li className="flex items-start gap-3 text-sm text-white/65">
-              <Phone className="mt-0.5 size-4 shrink-0 text-teal" aria-hidden="true" />
-              {siteConfig.contact.phone}
             </li>
           </ul>
         </div>

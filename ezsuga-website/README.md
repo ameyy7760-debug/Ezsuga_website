@@ -101,14 +101,11 @@ While a company's `websiteUrl` is empty, its CTA links to the detailed
 profile on the Our Companies page (never to a non-existent site). Companies
 with `status: "coming-soon"` display a Coming Soon badge instead of a link.
 
-### Configure the corporate domain
+### Corporate domain
 
-```bash
-NEXT_PUBLIC_SITE_URL=https://<confirmed-domain>
-```
-
-Also update `public/robots.txt` and `public/sitemap.xml`, which currently
-use the `https://ezsuga.example` placeholder.
+The site is configured for `https://www.ezsuga.com` (see `siteUrl` in
+`src/data/site.ts`, plus `public/robots.txt` and `public/sitemap.xml`).
+Override with `NEXT_PUBLIC_SITE_URL` if the domain ever changes.
 
 ### Configure contact details & the enquiry form
 

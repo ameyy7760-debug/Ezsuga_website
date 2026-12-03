@@ -9,11 +9,10 @@ export const siteConfig = {
   brandPromise: "Empowering Talent. Enabling Innovation. Driving Growth.",
 
   /**
-   * Configurable domain. Replace via NEXT_PUBLIC_SITE_URL (or edit the
-   * fallback) once the corporate domain is confirmed. Used for metadata,
-   * Open Graph, sitemap and robots.
+   * Corporate domain. Override via NEXT_PUBLIC_SITE_URL if needed.
+   * Used for metadata, Open Graph, sitemap and robots.
    */
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://ezsuga.example",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.ezsuga.com",
 
   description:
     "EZSUGA PRIVATE LIMITED is a future-focused organization committed to empowering individuals, institutions, and enterprises through innovative solutions in Talent Acquisition, Education, Artificial Intelligence, Technology, Business Consulting, Digital Transformation, Research & Development, and Global Strategic Partnerships.",

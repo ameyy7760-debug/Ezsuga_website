@@ -11,7 +11,6 @@ const navLinks = [
   { href: "/about", label: "About Us" },
   { href: "/companies", label: "Our Companies" },
   { href: "/capabilities", label: "Our Capabilities" },
-  { href: "/leadership", label: "Leadership" },
   { href: "/careers", label: "Careers" },
 ] as const;
 

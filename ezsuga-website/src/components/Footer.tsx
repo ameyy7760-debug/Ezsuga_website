@@ -9,7 +9,6 @@ const quickLinks = [
   { href: "/about", label: "About Us" },
   { href: "/companies", label: "Our Companies" },
   { href: "/capabilities", label: "Our Capabilities" },
-  { href: "/leadership", label: "Leadership" },
   { href: "/careers", label: "Careers" },
   { href: "/contact", label: "Contact Us" },
 ] as const;
